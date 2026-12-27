@@ -1,0 +1,4 @@
+:HL["/_next/static/chunks/1ml26z-hahmbh.css","style"]
+:HL["/_next/static/chunks/0nfdbp0zwzd48.css","style"]
+:HL["/assets/logo/logo-splash.webp","image",{"fetchPriority":"high"}]
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"/_not-found","param":null,"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}},"staleTime":300,"buildId":"AgpU0HszjECb1V_jmvIkS"}
